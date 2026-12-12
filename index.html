@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101820">
+<meta name="theme-color" content="#111111">
 <meta name="description" content="West Rand Reaction Unit provides residential and commercial security solutions, guarding, access control and technical security services in Roodepoort and the West Rand.">
 <title>West Rand Reaction Unit | Security for Home & Business</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +24,60 @@ footer{background:#09121a;color:#b5c3ca;padding:48px 0 20px}.footer-grid{display
 @media(max-width:850px){.navlinks{gap:16px}.navbutton{display:none}.about-layout{gap:35px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
 @media(max-width:680px){.topline .container{justify-content:center}.nav{height:72px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#101820;padding:18px 4% 22px;flex-direction:column;align-items:flex-start;border-top:1px solid #34434c}.navlinks.open{display:flex}.hero-content{padding:82px 0 80px}.hero h1{font-size:clamp(39px,12vw,58px)}.hero p{font-size:15px}.hero-note{gap:12px;flex-direction:column}.proof-grid{grid-template-columns:1fr;gap:17px}.proof-item{padding:0 2px}section{padding:65px 0}.about-layout,.contact-layout{grid-template-columns:1fr;gap:30px}.about-visual{min-height:290px;margin-left:15px}.about-label{left:-15px}.service-grid{grid-template-columns:1fr 1fr}.split-cta .container{align-items:flex-start;flex-direction:column}.why-grid{grid-template-columns:1fr;gap:20px}.faq-list{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}}
 @media(max-width:430px){.service-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero-actions .button{width:100%}.about-points{grid-template-columns:1fr}}
+
+/* Brand refresh: company red, black and white */
+:root{--ink:#111111;--ink2:#1b1b1b;--blue:#d71920;--cyan:#e21b23;--pale:#fff0f0;--paper:#f7f7f7;--white:#fff;--muted:#626262;--line:#e7e7e7;--shadow:0 18px 48px rgba(0,0,0,.10)}
+body{color:var(--ink);background:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(215,25,32,.35);outline-offset:3px}
+.topline{background:#080808;color:#f1f1f1}
+header{background:rgba(12,12,12,.97);box-shadow:0 5px 24px rgba(0,0,0,.12)}
+.brand-symbol{border-color:#e21b23;color:#e21b23;border-width:2.5px}
+.brand small{color:#c6c6c6}
+.navlinks a:hover{color:#ff454b}
+.navbutton,.button{background:#d71920;color:#fff;border-radius:7px;box-shadow:0 7px 18px rgba(215,25,32,.15)}
+.navbutton:hover,.button:hover{background:#b91017;color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(215,25,32,.22)}
+.button.dark{background:#111;color:#fff;box-shadow:none}
+.button.dark:hover{background:#333}
+.button.ghost{border-color:rgba(255,255,255,.65);color:#fff}
+.button.ghost:hover{background:#fff;color:#111}
+.hero{background-image:linear-gradient(90deg,rgba(0,0,0,.96) 0%,rgba(0,0,0,.84) 54%,rgba(0,0,0,.38) 100%),url('https://img1.wsimg.com/isteam/getty/1311084122/:/rs=w:1800,h:1000,cg:true,m/cr=w:1800,h:1000')}
+.hero:before{background:linear-gradient(135deg,transparent 58%,rgba(215,25,32,.18))}
+.hero .eyebrow{color:#ff777c}
+.hero h1 span{color:#ff343b}
+.hero-note span:before{color:#ff454b}
+.proof{background:#111;color:#fff}
+.proof-icon{border-color:rgba(226,27,35,.7);color:#ff454b;border-radius:9px}
+.eyebrow{color:#c9151c}
+.eyebrow:before{background:#d71920}
+.about-visual{border-radius:12px}
+.about-label{background:#d71920;color:#fff;border-radius:0 8px 8px 0}
+.service-card{border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.035)}
+.service-card:hover{border-color:#e9a1a4;box-shadow:0 16px 38px rgba(0,0,0,.09)}
+.service-icon{background:#fff0f0;color:#d71920;border-radius:10px}
+.service-card a,.contact-row a:hover,.map-link{color:#c9151c!important}
+.split-cta{background:linear-gradient(110deg,#090909,#262626);border-top:4px solid #d71920}
+.split-cta .eyebrow{color:#ff777c!important}
+.why-item{border-left-color:#d71920}
+.contact{background:#f7f7f7}
+.contact-icon{background:#fff0f0;color:#d71920;border-radius:10px}
+.contact-panel{border-radius:12px;box-shadow:0 15px 38px rgba(0,0,0,.06)}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#d71920;box-shadow:0 0 0 3px rgba(215,25,32,.1)}
+.faq-item{border-radius:10px;transition:border-color .2s,box-shadow .2s}
+.faq-item:hover{border-color:#e7a2a5;box-shadow:0 8px 22px rgba(0,0,0,.045)}
+footer{background:#080808}
+.footer-brand small{color:#ff777c}
+.footer-grid a:hover{color:#ff454b}
+.menu-toggle{border-radius:8px}
+@media(max-width:680px){
+ .navlinks{background:#111;border-top-color:#333}
+ .hero-content{padding-top:76px;padding-bottom:72px}
+ .hero-actions{gap:10px}
+ .hero-actions .button{min-height:48px}
+ .service-card{padding:23px 20px}
+ .contact-panel{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
 </style>
 </head>
 <body>
