@@ -78,6 +78,57 @@ footer{background:#080808}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
+
+/* Softer, more welcoming rounded visual treatment */
+:root{--shadow:0 18px 50px rgba(15,15,15,.085)}
+body{background:#fff}
+.container{width:min(1180px,91%)}
+.topline .container{padding-top:10px;padding-bottom:10px}
+.nav{height:86px}
+.brand-symbol{border-radius:14px;clip-path:none}
+.navbutton,.button{border-radius:999px;padding:14px 23px}
+.menu-toggle{border-radius:12px}
+.hero{border-radius:0 0 34px 34px}
+.hero-content{padding-top:124px;padding-bottom:122px}
+.hero h1{max-width:790px}
+.hero p{font-size:17px}
+.proof{margin:0 3.2%;border-radius:0 0 24px 24px}
+.proof-grid{padding:27px 0}
+.proof-icon{border-radius:13px}
+section{padding-top:96px;padding-bottom:96px}
+.section-intro{margin-bottom:46px}
+.section-intro h2{max-width:700px}
+.about-visual{border-radius:24px;overflow:hidden}
+.about-label{border-radius:0 18px 18px 0;padding:20px 25px}
+.service-card{border:1px solid #ededed;border-radius:20px;padding:30px 27px;min-height:238px;box-shadow:0 7px 24px rgba(0,0,0,.035)}
+.service-card:hover{transform:translateY(-7px);border-color:#f0b7b9;box-shadow:0 18px 40px rgba(0,0,0,.085)}
+.service-icon{width:52px;height:52px;border-radius:16px;font-size:22px}
+.split-cta{margin:0 3.2%;border-radius:26px;border-top:0;overflow:hidden}
+.split-cta .container{padding-top:12px;padding-bottom:12px}
+.why-item{border-left:0;border-top:3px solid #d71920;background:#fafafa;border-radius:0 0 16px 16px;padding:22px 22px 20px}
+.contact-icon{width:48px;height:48px;border-radius:15px}
+.contact-panel{border:1px solid #ededed;border-radius:22px;padding:34px;box-shadow:0 18px 45px rgba(0,0,0,.055)}
+.field input,.field select,.field textarea{border-radius:12px;padding:14px 15px;background:#fcfcfc}
+.field textarea{min-height:120px}
+.faq-item{border:1px solid #ededed;border-radius:16px;padding:23px;background:#fff}
+.faq-item:hover{transform:translateY(-2px)}
+footer{border-radius:28px 28px 0 0;padding-top:55px}
+@media(max-width:680px){
+ .nav{height:74px}
+ .navlinks{top:74px;border-radius:0 0 18px 18px}
+ .hero{border-radius:0 0 24px 24px}
+ .hero-content{padding-top:86px;padding-bottom:86px}
+ .hero-actions .button{width:auto;flex:1}
+ .proof{margin:0 4%;border-radius:0 0 18px 18px}
+ section{padding-top:70px;padding-bottom:70px}
+ .service-card{border-radius:17px;padding:23px 20px;min-height:0}
+ .split-cta{margin:0 4%;border-radius:20px}
+ .split-cta .container{padding-top:0;padding-bottom:0}
+ .contact-panel{padding:23px;border-radius:18px}
+ footer{border-radius:22px 22px 0 0}
+}
+@media(max-width:430px){.hero-actions{flex-direction:column}.hero-actions .button{width:100%}}
+
 </style>
 </head>
 <body>
