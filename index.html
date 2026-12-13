@@ -3,358 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0D1621">
-<meta name="description" content="West Rand Reaction Unit provides security guarding, access control, alarms, CCTV, electric fencing and gate motor maintenance in Roodepoort and the West Rand, Johannesburg.">
-<title>West Rand Reaction Unit | Security in Roodepoort</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D1621'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23F4B41A' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23F4B41A'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="West Rand Reaction Unit — professional guarding and technical security solutions in Roodepoort and the West Rand.">
+<title>West Rand Reaction Unit | Security Solutions</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --ink:#0D1621;--steel:#1E2B3A;--steel2:#2B3B4E;--concrete:#E9ECEF;--paper:#F6F7F8;
-  --amber:#F4B41A;--amber-d:#D99A08;--alarm:#E5483B;--text:#16212E;--muted:#5C6B7B;--line:#D5DAE0;
-  --on-dark:#C4CDD8;
-}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:"Archivo",system-ui,sans-serif;font-stretch:100%;color:var(--text);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
-.wrap{width:min(1180px,calc(100% - 32px));margin-inline:auto}
-h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1.02;letter-spacing:-.02em}
-section{padding:112px 0}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:10px;font-weight:700;font-size:16px;border:2px solid transparent;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
-.btn-amber{background:var(--amber);color:var(--ink)}
-.btn-amber:hover{background:#FFC93D}
-.btn-ghost{border-color:rgba(255,255,255,.28);color:#fff}
-.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
-
-/* header */
-header{position:sticky;top:0;z-index:40;background:rgba(13,22,33,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:center;gap:12px;color:#fff}
-.brand svg{width:36px;height:36px;flex:none}
-.brand b{display:block;font-stretch:125%;font-weight:800;font-size:15px;line-height:1.1;letter-spacing:-.01em}
-.brand span{display:block;font-size:12.5px;color:var(--on-dark);font-weight:500}
-.links{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:600;color:var(--on-dark)}
-.links a:hover{color:#fff}
-.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-.toggle{display:none;background:none;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:10px;width:46px;height:46px;cursor:pointer}
-.toggle svg{width:22px;height:22px;margin:auto}
-
-/* hero */
-.hero{background:var(--ink);color:#fff;padding:0;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);max-height:820px;padding-block:64px}
-.hero h1{font-size:clamp(40px,5.6vw,76px);max-width:11ch}
-.hero p.lede{margin-top:28px;max-width:46ch;font-size:19px;color:var(--on-dark)}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:40px}
-.hero-facts{display:flex;gap:36px;flex-wrap:wrap;margin-top:56px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;color:var(--on-dark)}
-.hero-facts b{display:block;color:#fff;font-weight:700;font-size:16px}
-
-.radar{position:relative;width:100%;max-width:520px;aspect-ratio:1;margin-inline:auto}
-.radar svg{width:100%;height:100%;display:block;overflow:visible}
-.ring{fill:none;stroke:rgba(255,255,255,.14);stroke-width:1}
-.grid-l{stroke:rgba(255,255,255,.08);stroke-width:1}
-.sweep{transform-origin:260px 260px;animation:sweep 7s linear infinite}
-.pulse{fill:none;stroke:var(--amber);stroke-width:2;transform-origin:260px 260px;opacity:0;animation:pulse 3.6s ease-out infinite}
-.pulse.p2{animation-delay:1.8s}
-.blip{fill:var(--amber)}
-.radar text{font-family:"Archivo",sans-serif;font-size:14px;font-weight:600;fill:#fff}
-.radar text.sub{fill:var(--on-dark);font-weight:500;font-size:12px}
-@keyframes sweep{to{transform:rotate(360deg)}}
-@keyframes pulse{0%{transform:scale(.05);opacity:.9}100%{transform:scale(1);opacity:0}}
-
-/* hazard stripe */
-.stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--amber) 0 18px,var(--ink) 18px 36px)}
-
-/* about */
-.about{background:var(--paper)}
-.about .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}
-.photo{position:relative;border-radius:14px;overflow:hidden;background:var(--steel);aspect-ratio:4/3.4}
-.photo img{width:100%;height:100%;object-fit:cover}
-.photo::after{content:"";position:absolute;left:0;bottom:0;width:38%;height:8px;background:var(--amber)}
-h2{font-size:clamp(30px,3.9vw,50px)}
-.about p{margin-top:22px;color:var(--muted);max-width:58ch}
-.about p:first-of-type{margin-top:28px}
-.sites{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}
-.sites span{padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:15px;background:#fff}
-
-/* services */
-.services{background:var(--steel);color:#fff}
-.services .head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:56px}
-.services .head p{color:var(--on-dark);max-width:52ch;justify-self:end}
-.board{border-top:2px solid var(--amber)}
-.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) auto;gap:32px;align-items:center;padding:30px 12px;border-bottom:1px solid rgba(255,255,255,.12);transition:background .18s}
-.row:hover{background:rgba(255,255,255,.04)}
-.row h3{font-size:clamp(21px,2.1vw,28px);letter-spacing:-.015em}
-.row p{color:var(--on-dark);font-size:16px;max-width:56ch}
-.row a{font-weight:700;color:var(--amber);white-space:nowrap;padding:10px 0;border-bottom:2px solid transparent}
-.row a:hover{border-bottom-color:var(--amber)}
-
-/* approach */
-.approach{background:var(--concrete)}
-.approach h2{max-width:20ch}
-.cols{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px}
-.col{padding:4px 36px 4px 0}
-.col+.col{padding-left:36px;border-left:2px solid var(--line)}
-.col h3{font-size:22px;letter-spacing:-.01em}
-.col p{margin-top:14px;color:var(--muted)}
-
-/* contact */
-.contact{background:var(--ink);color:#fff;position:relative}
-.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
-.contact h2{max-width:14ch}
-.bignum{display:block;margin-top:40px;font-stretch:125%;font-weight:800;font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;color:var(--amber);line-height:1.1}
-.bignum:hover{color:#FFC93D}
-.details{margin-top:36px;display:grid;gap:22px}
-.details dt{font-size:14px;color:var(--on-dark);font-weight:500}
-.details dd{margin:2px 0 0;font-weight:600;font-size:18px;overflow-wrap:anywhere}
-.details a:hover{color:var(--amber)}
-.details .map{display:inline-block;margin-top:6px;font-size:16px;color:var(--amber);border-bottom:2px solid transparent}
-.details .map:hover{border-bottom-color:var(--amber)}
-form{background:var(--paper);color:var(--text);border-radius:16px;padding:36px}
-form h3{font-size:26px}
-form .intro{margin-top:8px;color:var(--muted);font-size:15px}
-.fg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
-.field{display:grid;gap:7px}
-.field.full{grid-column:1/-1}
-label{font-weight:600;font-size:14px}
-input,select,textarea{font:inherit;font-size:16px;width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--text)}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(244,180,26,.55)}
-textarea{min-height:120px;resize:vertical}
-form .btn{width:100%}
-.note{margin-top:14px;font-size:13px;color:var(--muted)}
-
-/* footer */
-footer{background:#080F17;color:var(--on-dark);padding:56px 0 28px;font-size:15px}
-.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:36px}
-footer .brand{margin-bottom:16px}
-footer p{max-width:38ch}
-footer h4{color:#fff;font-size:15px;font-weight:700;margin-bottom:12px}
-footer .l{display:grid;gap:8px}
-footer a:hover{color:var(--amber)}
-.copy{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:13px;color:#8593A3}
-
+:root{--red:#d71920;--red2:#f02a32;--black:#101010;--charcoal:#191919;--white:#fff;--mist:#f4f4f4;--muted:#6b6b6b;--line:#e6e6e6;--radius:22px;--shadow:0 22px 65px rgba(0,0,0,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--black);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1200px,91%);margin:auto}
+.announcement{background:#080808;color:#eee;font-size:12px}.announcement .wrap{min-height:37px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.announcement a{color:#fff;font-weight:800}.announcement a:hover{color:#ff7479}
+header{position:sticky;top:0;z-index:30;background:rgba(15,15,15,.97);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.09)}.nav{height:84px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:13px;min-width:230px}.brand-mark{width:7px;height:48px;background:var(--red);border-radius:9px;box-shadow:5px 0 0 rgba(215,25,32,.2)}.brand-name{font-family:"Barlow Condensed",sans-serif;font-size:22px;line-height:.9;font-weight:900;letter-spacing:.035em}.brand-name small{display:block;color:#aaa;font:700 10px "DM Sans",sans-serif;letter-spacing:.24em;margin-top:8px}.links{display:flex;align-items:center;gap:27px;color:#ddd;font-size:13px;font-weight:700}.links a{transition:color .2s}.links a:hover{color:#ff535a}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;background:var(--red);color:#fff;font-size:13px;font-weight:800;border:1px solid var(--red);transition:.2s;cursor:pointer}.nav-cta:hover,.btn:hover{background:#b90f16;border-color:#b90f16;transform:translateY(-2px)}.btn-outline{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}.btn-outline:hover{background:#fff;color:#111;border-color:#fff}.toggle{display:none;background:#222;color:#fff;border:1px solid #444;border-radius:12px;padding:8px 12px;font-size:22px}
+.hero{background:#111;color:#fff;position:relative;overflow:hidden;min-height:660px;display:flex;align-items:center}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.97) 0%,rgba(0,0,0,.9) 37%,rgba(0,0,0,.53) 69%,rgba(0,0,0,.25) 100%);z-index:1}.hero:after{content:"";position:absolute;right:-130px;top:-180px;width:430px;height:900px;transform:rotate(24deg);background:rgba(215,25,32,.72);z-index:0}.hero-photo{position:absolute;inset:0 0 0 28%;background:url("https://img1.wsimg.com/isteam/ip/3d480dcb-9e05-48d5-bcdd-f4b54b250fba/235833264_885426755397485_2385919780678798403_.jpg") center 52%/cover no-repeat;opacity:.9}.hero-inner{position:relative;z-index:2;padding:100px 0 110px;max-width:760px}.kicker{display:flex;align-items:center;gap:11px;color:#ff7378;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}.kicker:before{content:"";width:34px;height:2px;background:var(--red)}h1,h2,h3,p{margin-top:0}.hero h1{font:900 clamp(56px,8vw,100px)/.91 "Barlow Condensed",sans-serif;letter-spacing:-.02em;text-transform:uppercase;margin:22px 0 22px;max-width:780px}.hero h1 span{color:#ff353d}.hero-copy{font-size:17px;line-height:1.8;color:#ddd;max-width:560px;margin-bottom:30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:48px;padding-top:21px;border-top:1px solid rgba(255,255,255,.2);color:#ddd;font-size:12px}.hero-meta span:before{content:"•";color:#ff3d45;font-size:20px;vertical-align:-2px;margin-right:8px}
+.trust-strip{background:var(--red);color:#fff}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:22px 0}.trust-item{display:flex;align-items:center;gap:13px}.trust-icon{width:42px;height:42px;border:1px solid rgba(255,255,255,.55);border-radius:13px;display:grid;place-items:center;font-size:18px}.trust-item b{display:block;font-size:13px}.trust-item small{display:block;color:#ffe1e2;font-size:11px}
+section{padding:96px 0}.section-head{max-width:690px;margin-bottom:44px}.section-head h2{font:800 clamp(38px,5vw,58px)/.98 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin:15px 0}.section-head p{color:var(--muted);font-size:15px;margin:0}.section-head .kicker{color:var(--red)}
+.intro-grid{display:grid;grid-template-columns:1fr .95fr;gap:70px;align-items:center}.intro-copy>p{color:var(--muted);font-size:15px}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin-top:28px}.tick{font-size:13px;font-weight:800;display:flex;align-items:center;gap:10px}.tick i{width:22px;height:22px;border-radius:50%;background:#ffe9ea;color:var(--red);font-style:normal;display:grid;place-items:center;font-size:12px}.brand-photo{position:relative;min-height:430px;border-radius:28px;overflow:hidden;background:#222;box-shadow:var(--shadow)}.brand-photo img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.photo-caption{position:absolute;left:0;bottom:0;background:var(--red);color:#fff;padding:18px 25px;border-radius:0 18px 0 0;font:800 24px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.services{background:var(--mist);position:relative;overflow:hidden}.services:before{content:"WRRU";position:absolute;right:-25px;top:20px;font:900 210px/.8 "Barlow Condensed",sans-serif;color:rgba(0,0,0,.025);pointer-events:none}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}.service{background:#fff;border:1px solid #e9e9e9;border-radius:22px;padding:29px 27px;min-height:235px;transition:transform .22s,box-shadow .22s,border-color .22s}.service:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:#f1b2b5}.service-icon{width:52px;height:52px;border-radius:16px;background:#fff0f0;color:var(--red);display:grid;place-items:center;font-size:22px;margin-bottom:21px}.service h3{font:800 26px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:10px}.service p{font-size:13px;color:var(--muted);margin-bottom:15px}.service a{font-size:12px;font-weight:800;color:var(--red)}
+.feature-band{background:#111;color:#fff;position:relative;overflow:hidden}.feature-band:after{content:"";position:absolute;width:360px;height:360px;border:65px solid rgba(215,25,32,.2);border-radius:50%;right:-110px;top:-160px}.feature-inner{display:flex;justify-content:space-between;align-items:center;gap:35px;position:relative;z-index:1}.feature-inner h2{font:800 clamp(40px,5vw,60px)/.95 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:15px 0}.feature-inner p{color:#bbb;max-width:640px;margin:0}.feature-inner .kicker{color:#ff7378}
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.reason{padding:27px;border-radius:20px;background:#f8f8f8;border-top:4px solid var(--red)}.reason h3{font:800 25px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:9px}.reason p{font-size:13px;color:var(--muted);margin:0}
+.contact{background:#f4f4f4}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:start}.contact-stack{display:grid;gap:17px}.contact-card{background:#fff;padding:18px;border-radius:17px;display:flex;gap:14px;align-items:flex-start;border:1px solid #eee}.contact-icon{width:45px;height:45px;flex:0 0 auto;background:#fff0f0;color:var(--red);border-radius:14px;display:grid;place-items:center;font-size:19px}.contact-card b{display:block;font-size:13px}.contact-card a,.contact-card span{font-size:13px;color:#666;overflow-wrap:anywhere}.contact-card a:hover{color:var(--red)}.maplink{display:inline-block;margin-top:6px;color:var(--red)!important;font-weight:800}
+.form-panel{background:#fff;border:1px solid #eaeaea;border-radius:25px;padding:34px;box-shadow:0 15px 45px rgba(0,0,0,.055)}.form-panel h3{font:800 32px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:8px}.form-panel>p{font-size:13px;color:var(--muted);margin-bottom:23px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:800;color:#444}.field input,.field select,.field textarea{width:100%;border:1px solid #ddd;border-radius:12px;padding:13px 14px;background:#fcfcfc;outline:none;font-size:13px}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(215,25,32,.1)}.field textarea{min-height:110px;resize:vertical}.form-note{font-size:10px!important;color:#888!important;margin:12px 0 0!important}
+footer{background:#090909;color:#bbb;padding:52px 0 22px;border-radius:30px 30px 0 0}.footer-grid{display:grid;grid-template-columns:1.2fr .7fr 1fr;gap:35px;padding-bottom:32px}.footer-logo{font:900 30px/.9 "Barlow Condensed",sans-serif;color:#fff;text-transform:uppercase}.footer-logo span{color:#f12b33}.footer-logo small{display:block;color:#999;font:700 10px "DM Sans",sans-serif;letter-spacing:.2em;margin-top:9px}.footer-grid p,.footer-grid a,.footer-grid span{font-size:12px;color:#aaa}.footer-grid h4{font-size:12px;color:#fff;margin-bottom:13px}.footer-links{display:grid;gap:9px}.footer-grid a:hover{color:#ff545b}.copyright{border-top:1px solid #292929;padding-top:17px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#777;font-size:10px}
 .mobile-bar{display:none}
-
-@media(max-width:960px){
-  section{padding:80px 0}
-  .hero .wrap{grid-template-columns:1fr;min-height:0;max-height:none;padding-block:56px 64px;gap:48px}
-  .radar{max-width:380px}
-  .about .wrap,.contact .wrap{grid-template-columns:1fr;gap:48px}
-  .services .head{grid-template-columns:1fr;gap:18px}
-  .services .head p{justify-self:start}
-  .row{grid-template-columns:1fr auto;gap:10px 20px;padding:26px 4px}
-  .row p{grid-column:1/-1;order:3}
-  .cols{grid-template-columns:1fr;gap:0}
-  .col,.col+.col{padding:28px 0;border-left:0}
-  .col+.col{border-top:2px solid var(--line)}
-  .fgrid{grid-template-columns:1fr 1fr}
-  .fgrid>div:first-child{grid-column:1/-1}
-}
-@media(max-width:760px){
-  body{font-size:16px}
-  .toggle{display:grid}
-  .nav .btn{display:none}
-  .links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--ink);flex-direction:column;align-items:flex-start;gap:0;padding:8px 16px 20px;border-bottom:1px solid rgba(255,255,255,.1)}
-  .links.open{display:flex}
-  .links a{padding:14px 0;width:100%;font-size:17px;border-bottom:1px solid rgba(255,255,255,.08)}
-  .hero-actions .btn{width:100%}
-  .hero-facts{gap:22px;margin-top:44px}
-  .fg{grid-template-columns:1fr}
-  form{padding:26px 20px}
-  .fgrid{grid-template-columns:1fr}
-  footer{padding-bottom:104px}
-  .mobile-bar{position:fixed;z-index:50;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;background:var(--ink);border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
-  .mobile-bar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;font-weight:700;font-size:16px;color:#fff;background:var(--steel2)}
-  .mobile-bar a:first-child{background:var(--amber);color:var(--ink)}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .sweep,.pulse{animation:none}
-  .pulse{opacity:.35;transform:scale(.6)}
-  *{transition:none!important}
-}
+@media(max-width:850px){.links{gap:16px}.nav-cta{display:none}.intro-grid{gap:35px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
+@media(max-width:680px){.announcement .wrap{justify-content:center;padding:7px 0}.nav{height:72px}.toggle{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;background:#111;padding:20px 5%;flex-direction:column;align-items:flex-start;border-top:1px solid #333}.links.open{display:flex}.hero{min-height:610px}.hero-photo{inset:0;background-position:60% center}.hero:before{background:linear-gradient(90deg,rgba(0,0,0,.95),rgba(0,0,0,.77) 68%,rgba(0,0,0,.45))}.hero:after{right:-260px;opacity:.65}.hero-inner{padding:78px 0 83px}.hero h1{font-size:clamp(56px,14vw,82px)}.hero-copy{font-size:15px}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%}.hero-meta{flex-direction:column;gap:7px;margin-top:35px}.trust-grid{grid-template-columns:1fr;gap:15px;padding:20px 0}.trust-item{padding:0 3px}section{padding:70px 0}.intro-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.brand-photo{min-height:320px}.service-grid{grid-template-columns:1fr 1fr}.feature-inner{align-items:flex-start;flex-direction:column}.reasons{grid-template-columns:1fr}.form-panel{padding:24px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.mobile-bar{position:fixed;z-index:25;bottom:12px;left:4%;right:4%;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:7px;background:#111;border:1px solid #333;border-radius:999px;box-shadow:0 12px 35px rgba(0,0,0,.28)}.mobile-bar a{display:flex;align-items:center;justify-content:center;padding:10px 8px;border-radius:999px;color:#fff;font-size:12px;font-weight:800}.mobile-bar a:first-child{background:var(--red)}.mobile-bar a:last-child{background:#282828}footer{padding-bottom:90px}}
+@media(max-width:430px){.service-grid{grid-template-columns:1fr}.ticks{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.brand-name{font-size:20px}.brand{min-width:0}.brand-photo{min-height:280px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
 </head>
 <body>
-
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="West Rand Reaction Unit, home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F4B41A"/><circle cx="32" cy="32" r="20" fill="none" stroke="#0D1621" stroke-width="4"/><circle cx="32" cy="32" r="7" fill="#0D1621"/><path d="M32 32 L50 14" stroke="#0D1621" stroke-width="4" stroke-linecap="round"/></svg>
-      <span><b>West Rand Reaction Unit</b><span>Security, Roodepoort</span></span>
-    </a>
-    <button class="toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav class="links" id="menu" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#approach">Our approach</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn-amber" href="tel:+27871491538">Call 087 149 1538</a>
-  </div>
-</header>
-
-<main id="top">
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <h1>Guarding and response for the West Rand.</h1>
-        <p class="lede">One local team for security guarding, access control, alarms, CCTV, electric fencing and gate motors. For homes, estates and businesses in Roodepoort and around.</p>
-        <div class="hero-actions">
-          <a class="btn btn-amber" href="tel:+27871491538">Call 087 149 1538</a>
-          <a class="btn btn-ghost" href="https://wa.me/27658314179">WhatsApp us</a>
-        </div>
-        <div class="hero-facts">
-          <div><b>Based in</b>Weltevredenpark, Roodepoort</div>
-          <div><b>Sites</b>Residential, commercial, industrial</div>
-        </div>
-      </div>
-
-      <div class="radar" role="img" aria-label="Radar graphic centred on the West Rand Reaction Unit base in Weltevredenpark, Roodepoort">
-        <svg viewBox="0 0 520 520">
-          <defs>
-            <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F4B41A" stop-opacity=".16"/><stop offset="1" stop-color="#F4B41A" stop-opacity="0"/></radialGradient>
-            <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F4B41A" stop-opacity="0"/><stop offset="1" stop-color="#F4B41A" stop-opacity=".38"/></linearGradient>
-          </defs>
-          <circle cx="260" cy="260" r="250" fill="url(#glow)"/>
-          <circle class="ring" cx="260" cy="260" r="250"/>
-          <circle class="ring" cx="260" cy="260" r="187"/>
-          <circle class="ring" cx="260" cy="260" r="125"/>
-          <circle class="ring" cx="260" cy="260" r="62"/>
-          <line class="grid-l" x1="10" y1="260" x2="510" y2="260"/>
-          <line class="grid-l" x1="260" y1="10" x2="260" y2="510"/>
-          <line class="grid-l" x1="84" y1="84" x2="436" y2="436"/>
-          <line class="grid-l" x1="436" y1="84" x2="84" y2="436"/>
-          <g class="sweep"><path d="M260 260 L510 260 A250 250 0 0 0 481 143 Z" fill="url(#beam)" transform="rotate(-0 260 260)"/><line x1="260" y1="260" x2="510" y2="260" stroke="#F4B41A" stroke-width="2"/></g>
-          <circle class="pulse" cx="260" cy="260" r="250"/>
-          <circle class="pulse p2" cx="260" cy="260" r="250"/>
-          <circle class="blip" cx="260" cy="260" r="9"/>
-          <circle cx="260" cy="260" r="16" fill="none" stroke="#F4B41A" stroke-width="2"/>
-          <text x="284" y="252">Our base</text>
-          <text class="sub" x="284" y="270">Weltevredenpark</text>
-        </svg>
-      </div>
-    </div>
-  </section>
-  <div class="stripe" aria-hidden="true"></div>
-
-  <section class="about" id="about">
-    <div class="wrap">
-      <div class="photo">
-        <img src="https://img1.wsimg.com/isteam/ip/3d480dcb-9e05-48d5-bcdd-f4b54b250fba/235833264_885426755397485_2385919780678798403_.jpg" alt="West Rand Reaction Unit branded company vehicle" loading="lazy">
-      </div>
-      <div>
-        <h2>Local security, run from Roodepoort.</h2>
-        <p>West Rand Reaction Unit provides residential and corporate security from its base in Weltevredenpark. The service covers guarding as well as a technical division for the systems that protect a property.</p>
-        <p>Every property is different. Talk to the team about your site and they will explain which services suit it.</p>
-        <div class="sites">
-          <span>Residential estates</span><span>Commercial premises</span><span>Industrial facilities</span><span>Special events</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="services" id="services">
-    <div class="wrap">
-      <div class="head">
-        <h2>What we can put on your site.</h2>
-        <p>Six services, from people on the ground to the technology that supports them. Contact us to confirm availability for your property.</p>
-      </div>
-      <div class="board">
-        <div class="row"><h3>Security guarding</h3><p>Guards for residential estates, industrial facilities, commercial premises and special events.</p><a href="#contact" data-service="Security guarding">Enquire</a></div>
-        <div class="row"><h3>Access control</h3><p>Systems that manage who enters your property, facility or site.</p><a href="#contact" data-service="Access control">Enquire</a></div>
-        <div class="row"><h3>Alarm systems</h3><p>Alarms that form part of a coordinated security setup for your property.</p><a href="#contact" data-service="Alarm systems">Enquire</a></div>
-        <div class="row"><h3>CCTV systems</h3><p>Cameras that give you visibility across the key areas of your property.</p><a href="#contact" data-service="CCTV systems">Enquire</a></div>
-        <div class="row"><h3>Electric fencing</h3><p>Perimeter security for residential and commercial sites.</p><a href="#contact" data-service="Electric fencing">Enquire</a></div>
-        <div class="row"><h3>Gate motors and maintenance</h3><p>Gate motor services and maintenance contracts for your site systems.</p><a href="#contact" data-service="Gate motors and maintenance">Enquire</a></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="approach" id="approach">
-    <div class="wrap">
-      <h2>Security that fits the site.</h2>
-      <div class="cols">
-        <div class="col"><h3>Tailored to your property</h3><p>Describe your site and what worries you. We suggest an approach that suits it.</p></div>
-        <div class="col"><h3>People and technology</h3><p>Guarding and technical systems come from the same company, so they work as one setup.</p></div>
-        <div class="col"><h3>Direct contact</h3><p>Call, WhatsApp or email the team yourself to ask about services, availability and consultations.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div>
-        <h2>Talk to us about your site.</h2>
-        <a class="bignum" href="tel:+27871491538">087 149 1538</a>
-        <dl class="details">
-          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/27658314179">065 831 4179</a></dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:guarding@westrandreaction.co.za">guarding@westrandreaction.co.za</a></dd></div>
-          <div><dt>Office</dt><dd>24A Ridderspoor Avenue, Weltevredenpark, Roodepoort, Gauteng<br><a class="map" href="https://www.google.com/maps/search/?api=1&query=West+Rand+Reaction+Unit+24A+Ridderspoor+Avenue+Roodepoort" target="_blank" rel="noopener">Get directions</a></dd></div>
-        </dl>
-      </div>
-
-      <form id="enquiry">
-        <h3>Send an enquiry</h3>
-        <p class="intro">Fill this in and your email app opens with the message ready to send.</p>
-        <div class="fg">
-          <div class="field"><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
-          <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" required autocomplete="tel"></div>
-          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email"></div>
-          <div class="field"><label for="service">Service</label>
-            <select id="service" name="service" required>
-              <option value="">Choose a service</option>
-              <option>Security guarding</option><option>Access control</option><option>Alarm systems</option><option>CCTV systems</option><option>Electric fencing</option><option>Gate motors and maintenance</option><option>General enquiry</option>
-            </select></div>
-          <div class="field full"><label for="message">How can we help?</label><textarea id="message" name="message"></textarea></div>
-          <div class="field full"><button class="btn btn-amber" type="submit">Open email enquiry</button></div>
-        </div>
-        <p class="note">Nothing is stored or sent by this website. Your email app sends the message.</p>
-      </form>
-    </div>
-  </section>
+<div class="announcement"><div class="wrap"><span>Professional security solutions · Roodepoort & West Rand</span><span>Call <a href="tel:+27871491538">087 149 1538</a> &nbsp;·&nbsp; WhatsApp <a href="https://wa.me/27658314179">065 831 4179</a></span></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home" aria-label="West Rand Reaction Unit home"><span class="brand-mark"></span><span class="brand-name">WEST RAND<small>REACTION UNIT</small></span></a>
+<button class="toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#why">Why WRRU</a><a href="#contact">Contact</a></nav>
+<a class="nav-cta" href="#contact">Request an enquiry ↗</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-photo" role="img" aria-label="West Rand Reaction Unit branded company vehicle"></div><div class="wrap"><div class="hero-inner">
+<div class="kicker">West Rand · Roodepoort · Gauteng</div>
+<h1>Security that<br><span>stands out.</span></h1>
+<p class="hero-copy">Professional security solutions for homes, estates and businesses. One team for guarding, access management and technical security systems.</p>
+<div class="hero-actions"><a class="btn" href="tel:+27871491538">Call 087 149 1538 <span>↗</span></a><a class="btn btn-outline" href="#services">Explore our services</a></div>
+<div class="hero-meta"><span>Residential & commercial sites</span><span>Guarding & technical solutions</span><span>Based in Roodepoort</span></div>
+</div></div></section>
+<div class="trust-strip"><div class="wrap trust-grid">
+<div class="trust-item"><span class="trust-icon">⌂</span><span><b>Residential security</b><small>Homes, estates and communities</small></span></div>
+<div class="trust-item"><span class="trust-icon">▣</span><span><b>Business security</b><small>Commercial and industrial sites</small></span></div>
+<div class="trust-item"><span class="trust-icon">◉</span><span><b>Technical solutions</b><small>Security systems and maintenance</small></span></div>
+</div></div>
+<section id="about"><div class="wrap intro-grid">
+<div class="intro-copy"><div class="section-head"><div class="kicker">About the company</div><h2>Local knowledge.<br>Professional protection.</h2><p>West Rand Reaction Unit provides residential and corporate security solutions from its base in Weltevredenpark, Roodepoort. Its published services include guarding and a technical division supporting property security.</p></div>
+<p>Every property has different needs. The team can discuss your environment, identify the services that may suit your site and explain the available options directly.</p>
+<div class="ticks"><div class="tick"><i>✓</i> Residential estates</div><div class="tick"><i>✓</i> Commercial premises</div><div class="tick"><i>✓</i> Industrial facilities</div><div class="tick"><i>✓</i> Special events</div></div>
+</div>
+<div class="brand-photo"><img src="https://img1.wsimg.com/isteam/ip/3d480dcb-9e05-48d5-bcdd-f4b54b250fba/235833264_885426755397485_2385919780678798403_.jpg" alt="West Rand Reaction Unit branded company vehicle"><div class="photo-caption">West Rand Reaction Unit</div></div>
+</div></section>
+<section class="services" id="services"><div class="wrap"><div class="section-head"><div class="kicker">What we do</div><h2>Security solutions<br>for every environment.</h2><p>Explore the services listed by West Rand Reaction Unit. Contact the company to confirm current availability and discuss your specific requirements.</p></div>
+<div class="service-grid">
+<article class="service"><div class="service-icon">▣</div><h3>Security guarding</h3><p>Guarding solutions for residential estates, industrial facilities, commercial premises and special events.</p><a href="#contact">Enquire about guarding ↗</a></article>
+<article class="service"><div class="service-icon">⌑</div><h3>Access control</h3><p>Access management solutions to help manage entry to your property, facility or site.</p><a href="#contact">Enquire about access control ↗</a></article>
+<article class="service"><div class="service-icon">⌁</div><h3>Alarm systems</h3><p>Alarm solutions that can form part of a coordinated security setup for your property.</p><a href="#contact">Enquire about alarms ↗</a></article>
+<article class="service"><div class="service-icon">▦</div><h3>CCTV systems</h3><p>Camera and surveillance solutions to improve visibility across key areas of a property.</p><a href="#contact">Enquire about CCTV ↗</a></article>
+<article class="service"><div class="service-icon">⌂</div><h3>Electric fencing</h3><p>Perimeter security systems for residential and commercial sites.</p><a href="#contact">Enquire about fencing ↗</a></article>
+<article class="service"><div class="service-icon">⚙</div><h3>Gate motors & maintenance</h3><p>Gate motor services and security maintenance contracts for site systems.</p><a href="#contact">Enquire about maintenance ↗</a></article>
+</div></div></section>
+<section class="feature-band"><div class="wrap feature-inner"><div><div class="kicker">Your site. Your requirements.</div><h2>Let's find the right<br>security setup.</h2><p>From a residential property to a busy commercial site, start with a conversation about the people, access points and systems that matter to you.</p></div><a class="btn" href="#contact">Talk to the team ↗</a></div></section>
+<section id="why"><div class="wrap"><div class="section-head"><div class="kicker">Why West Rand Reaction Unit</div><h2>A practical approach<br>to site security.</h2><p>Security works best when the solution fits the environment and the people who use it every day.</p></div>
+<div class="reasons"><article class="reason"><h3>Tailored service</h3><p>Discuss your property's requirements and explore an approach suited to your site.</p></article><article class="reason"><h3>People & technology</h3><p>Published services cover guarding alongside technical security systems.</p></article><article class="reason"><h3>Direct contact</h3><p>Speak with the company directly about service information, availability and consultations.</p></article></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Get in touch</div><h2>Let's talk about<br>your security needs.</h2><p>Call, WhatsApp or email West Rand Reaction Unit to discuss a service enquiry.</p></div>
+<div class="contact-grid"><div class="contact-stack">
+<div class="contact-card"><span class="contact-icon">☎</span><div><b>Telephone</b><a href="tel:+27871491538">087 149 1538</a></div></div>
+<div class="contact-card"><span class="contact-icon">◉</span><div><b>WhatsApp</b><a href="https://wa.me/27658314179">065 831 4179</a></div></div>
+<div class="contact-card"><span class="contact-icon">✉</span><div><b>Email</b><a href="mailto:guarding@westrandreaction.co.za">guarding@westrandreaction.co.za</a></div></div>
+<div class="contact-card"><span class="contact-icon">⌖</span><div><b>Office</b><span>24A Ridderspoor Avenue, Weltevredenpark, Roodepoort, Gauteng, South Africa</span><br><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=West+Rand+Reaction+Unit+24A+Ridderspoor+Avenue+Roodepoort" target="_blank" rel="noopener">Open in Google Maps ↗</a></div></div>
+</div>
+<div class="form-panel"><h3>Send an enquiry</h3><p>Fill in your details and your email app will open with the message prepared.</p>
+<form id="enquiry"><div class="formgrid">
+<div class="field"><label for="name">Your name</label><input id="name" name="name" required autocomplete="name" placeholder="Full name"></div>
+<div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" required autocomplete="tel" placeholder="Your number"></div>
+<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<div class="field"><label for="service">Service</label><select id="service" name="service" required><option value="">Select a service</option><option>Security guarding</option><option>Access control</option><option>Alarm systems</option><option>CCTV systems</option><option>Electric fencing</option><option>Gate motors and maintenance</option><option>General enquiry</option></select></div>
+<div class="field full"><label for="message">How can we help?</label><textarea id="message" name="message" placeholder="Tell us a little about your property or enquiry"></textarea></div>
+<div class="field full"><button class="btn" type="submit">Prepare email enquiry ↗</button></div>
+</div><p class="form-note">This form opens an email on your device. It does not store or send your details through this website.</p></form>
+</div></div></div></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div class="fgrid">
-      <div>
-        <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F4B41A"/><circle cx="32" cy="32" r="20" fill="none" stroke="#0D1621" stroke-width="4"/><circle cx="32" cy="32" r="7" fill="#0D1621"/><path d="M32 32 L50 14" stroke="#0D1621" stroke-width="4" stroke-linecap="round"/></svg><span><b>West Rand Reaction Unit</b></span></div>
-        <p>Residential and commercial guarding and technical security in Roodepoort and the West Rand.</p>
-      </div>
-      <div><h4>Pages</h4><div class="l"><a href="#about">About</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></div></div>
-      <div><h4>Contact</h4><div class="l"><a href="tel:+27871491538">087 149 1538</a><a href="https://wa.me/27658314179">WhatsApp 065 831 4179</a><a href="mailto:guarding@westrandreaction.co.za">guarding@westrandreaction.co.za</a></div></div>
-    </div>
-    <div class="copy">© <span id="year">2026</span> West Rand Reaction Unit. All rights reserved.</div>
-  </div>
-</footer>
-
-<div class="mobile-bar"><a href="tel:+27871491538">Call now</a><a href="https://wa.me/27658314179">WhatsApp</a></div>
-
+<footer><div class="wrap"><div class="footer-grid">
+<div><div class="footer-logo">WEST RAND <span>REACTION</span><br>UNIT<small>SECURITY SOLUTIONS · ROODEPOORT</small></div><p>Residential and commercial guarding and technical security solutions in Roodepoort and the West Rand.</p></div>
+<div><h4>Explore</h4><div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#why">Why WRRU</a><a href="#contact">Contact</a></div></div>
+<div><h4>Contact</h4><div class="footer-links"><a href="tel:+27871491538">087 149 1538</a><a href="https://wa.me/27658314179">WhatsApp 065 831 4179</a><a href="mailto:guarding@westrandreaction.co.za">guarding@westrandreaction.co.za</a><span>Weltevredenpark, Roodepoort, Gauteng</span></div></div>
+</div><div class="copyright"><span>© <span id="year"></span> West Rand Reaction Unit. All rights reserved.</span><span>Business details should be approved by the company before launch.</span></div></div></footer>
+<div class="mobile-bar"><a href="tel:+27871491538">☎ Call now</a><a href="https://wa.me/27658314179">WhatsApp</a></div>
 <script>
 document.getElementById("year").textContent=new Date().getFullYear();
-const toggle=document.querySelector(".toggle"),menu=document.getElementById("menu");
-function closeMenu(){menu.classList.remove("open");toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Open menu")}
-toggle.addEventListener("click",()=>{const o=menu.classList.toggle("open");toggle.setAttribute("aria-expanded",String(o));toggle.setAttribute("aria-label",o?"Close menu":"Open menu")});
-menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",closeMenu));
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});
-// "Enquire" links preselect the service in the form
-document.querySelectorAll("[data-service]").forEach(a=>a.addEventListener("click",()=>{document.getElementById("service").value=a.dataset.service}));
-document.getElementById("enquiry").addEventListener("submit",e=>{
-  e.preventDefault();
-  const d=new FormData(e.currentTarget);
-  const subject=encodeURIComponent("Website enquiry - "+d.get("service"));
-  const body=encodeURIComponent("Name: "+d.get("name")+"\nPhone: "+d.get("phone")+"\nEmail: "+(d.get("email")||"Not provided")+"\nService: "+d.get("service")+"\n\nMessage:\n"+(d.get("message")||"Not provided"));
-  location.href="mailto:guarding@westrandreaction.co.za?subject="+subject+"&body="+body;
-});
+const toggle=document.querySelector(".toggle"),links=document.querySelector(".links");
+toggle.addEventListener("click",()=>{const open=links.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));toggle.textContent=open?"×":"☰"});
+links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("open");toggle.setAttribute("aria-expanded","false");toggle.textContent="☰"}));
+document.getElementById("enquiry").addEventListener("submit",e=>{e.preventDefault();const d=new FormData(e.currentTarget);const subject=encodeURIComponent("Website enquiry - "+d.get("service"));const body=encodeURIComponent("Name: "+d.get("name")+"\nPhone: "+d.get("phone")+"\nEmail: "+(d.get("email")||"Not provided")+"\nService: "+d.get("service")+"\n\nMessage:\n"+(d.get("message")||"Not provided"));location.href="mailto:guarding@westrandreaction.co.za?subject="+subject+"&body="+body});
 </script>
 </body>
 </html>
