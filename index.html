@@ -3,182 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0D1621">
+<meta name="theme-color" content="#11130E">
 <meta name="description" content="West Rand Reaction Unit provides security guarding, access control, alarms, CCTV, electric fencing and gate motor maintenance in Roodepoort and the West Rand, Johannesburg.">
 <title>West Rand Reaction Unit | Security in Roodepoort</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D1621'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23F4B41A' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23F4B41A'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2311130E'/%3E%3Cpath d='M8 8h18v6H14v12H8zM56 8H38v6h12v12h6zM8 56h18v-6H14V38H8zM56 56H38v-6h12V38h6z' fill='%23FF6A1A'/%3E%3Crect x='26' y='26' width='12' height='12' fill='%23E8E4D4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&family=Big+Shoulders+Stencil+Display:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0D1621;--steel:#1E2B3A;--steel2:#2B3B4E;--concrete:#E9ECEF;--paper:#F6F7F8;
-  --amber:#F4B41A;--amber-d:#D99A08;--alarm:#E5483B;--text:#16212E;--muted:#5C6B7B;--line:#D5DAE0;
-  --on-dark:#C4CDD8;
+  --coal:#11130E;--coal2:#1A1D14;--green:#3A4630;--green2:#4B5A3E;--khaki:#B8B08C;
+  --bone:#E8E4D4;--bone2:#DAD5C0;--orange:#FF6A1A;--orange-d:#E85A0C;
+  --text:#1B1E15;--muted:#5A5D4C;--on-dark:#C9C6B2;
+  --stencil:"Big Shoulders Stencil Display","Arial Narrow",Impact,sans-serif;
+  --body:"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:"Archivo",system-ui,sans-serif;font-stretch:100%;color:var(--text);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);font-size:19px;line-height:1.55;color:var(--text);background:var(--bone);-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.09;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
-.wrap{width:min(1180px,calc(100% - 32px));margin-inline:auto}
-h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1.02;letter-spacing:-.02em}
-section{padding:112px 0}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{width:min(1200px,calc(100% - 32px));margin-inline:auto}
+h1,h2,h3{font-family:var(--stencil);font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:.01em}
+section{padding:110px 0;position:relative}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:10px;font-weight:700;font-size:16px;border:2px solid transparent;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
-.btn-amber{background:var(--amber);color:var(--ink)}
-.btn-amber:hover{background:#FFC93D}
-.btn-ghost{border-color:rgba(255,255,255,.28);color:#fff}
-.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;font-family:var(--stencil);font-weight:800;font-size:22px;letter-spacing:.04em;text-transform:uppercase;border:3px solid var(--orange);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn-o{background:var(--orange);color:var(--coal)}
+.btn-o:hover{background:#FF8440;border-color:#FF8440}
+.btn-l{background:transparent;color:var(--bone);border-color:var(--bone)}
+.btn-l:hover{background:var(--bone);color:var(--coal)}
 
 /* header */
-header{position:sticky;top:0;z-index:40;background:rgba(13,22,33,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+header{position:sticky;top:0;z-index:50;background:var(--coal);border-bottom:3px solid var(--orange)}
 .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:center;gap:12px;color:#fff}
-.brand svg{width:36px;height:36px;flex:none}
-.brand b{display:block;font-stretch:125%;font-weight:800;font-size:15px;line-height:1.1;letter-spacing:-.01em}
-.brand span{display:block;font-size:12.5px;color:var(--on-dark);font-weight:500}
-.links{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:600;color:var(--on-dark)}
-.links a:hover{color:#fff}
-.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-.toggle{display:none;background:none;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:10px;width:46px;height:46px;cursor:pointer}
-.toggle svg{width:22px;height:22px;margin:auto}
+.brand{display:flex;align-items:center;gap:12px;color:var(--bone)}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{font-family:var(--stencil);font-weight:900;font-size:25px;line-height:.9;letter-spacing:.03em;text-transform:uppercase;display:block}
+.brand small{display:block;font-size:14px;color:var(--khaki);font-weight:500;margin-top:3px}
+.links{display:flex;gap:32px;font-size:18px;font-weight:600;color:var(--on-dark)}
+.links a:hover{color:var(--orange)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:19px}
+.toggle{display:none;width:48px;height:48px;background:none;border:2px solid var(--khaki);color:var(--bone);cursor:pointer}
+.toggle svg{width:24px;height:24px;margin:auto}
 
 /* hero */
-.hero{background:var(--ink);color:#fff;padding:0;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);max-height:820px;padding-block:64px}
-.hero h1{font-size:clamp(40px,5.6vw,76px);max-width:11ch}
-.hero p.lede{margin-top:28px;max-width:46ch;font-size:19px;color:var(--on-dark)}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:40px}
-.hero-facts{display:flex;gap:36px;flex-wrap:wrap;margin-top:56px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;color:var(--on-dark)}
-.hero-facts b{display:block;color:#fff;font-weight:700;font-size:16px}
+.hero{background:var(--coal);color:var(--bone);padding:0;overflow:hidden}
+.camo{position:absolute;inset:0;width:100%;height:100%;opacity:.9}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:48px;align-items:center;padding-block:76px 88px;min-height:calc(100svh - 75px);max-height:860px}
+.hero h1{font-size:clamp(60px,9.6vw,160px);font-weight:900;line-height:.82;letter-spacing:.005em}
+.hero h1 span{display:block}
+.hero h1 .o{color:var(--orange)}
+.hero .lede{margin-top:34px;max-width:34ch;font-size:23px;line-height:1.35;color:var(--bone);font-weight:500}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.field-photo{position:relative;background:var(--bone);padding:12px 12px 56px;transform:rotate(2.2deg);box-shadow:0 26px 60px rgba(0,0,0,.55);max-width:430px;justify-self:center;width:100%}
+.field-photo .ph{aspect-ratio:4/4.3;background:var(--green) ;overflow:hidden}
+.field-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.05)}
+.field-photo figcaption{position:absolute;left:16px;right:16px;bottom:13px;font-family:var(--stencil);font-weight:800;font-size:23px;color:var(--coal);text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.tape{position:absolute;width:120px;height:34px;background:var(--orange);opacity:.92;top:-14px;left:50%;margin-left:-60px;transform:rotate(-4deg)}
 
-.radar{position:relative;width:100%;max-width:520px;aspect-ratio:1;margin-inline:auto}
-.radar svg{width:100%;height:100%;display:block;overflow:visible}
-.ring{fill:none;stroke:rgba(255,255,255,.14);stroke-width:1}
-.grid-l{stroke:rgba(255,255,255,.08);stroke-width:1}
-.sweep{transform-origin:260px 260px;animation:sweep 7s linear infinite}
-.pulse{fill:none;stroke:var(--amber);stroke-width:2;transform-origin:260px 260px;opacity:0;animation:pulse 3.6s ease-out infinite}
-.pulse.p2{animation-delay:1.8s}
-.blip{fill:var(--amber)}
-.radar text{font-family:"Archivo",sans-serif;font-size:14px;font-weight:600;fill:#fff}
-.radar text.sub{fill:var(--on-dark);font-weight:500;font-size:12px}
-@keyframes sweep{to{transform:rotate(360deg)}}
-@keyframes pulse{0%{transform:scale(.05);opacity:.9}100%{transform:scale(1);opacity:0}}
-
-/* hazard stripe */
-.stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--amber) 0 18px,var(--ink) 18px 36px)}
+.tapeband{background:var(--orange);color:var(--coal);overflow:hidden;border-block:3px solid var(--coal)}
+.tapeband div{display:flex;gap:44px;padding:14px 0;white-space:nowrap;font-family:var(--stencil);font-weight:900;font-size:27px;text-transform:uppercase;letter-spacing:.05em;justify-content:center;flex-wrap:wrap;row-gap:4px}
 
 /* about */
-.about{background:var(--paper)}
-.about .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}
-.photo{position:relative;border-radius:14px;overflow:hidden;background:var(--steel);aspect-ratio:4/3.4}
-.photo img{width:100%;height:100%;object-fit:cover}
-.photo::after{content:"";position:absolute;left:0;bottom:0;width:38%;height:8px;background:var(--amber)}
-h2{font-size:clamp(30px,3.9vw,50px)}
-.about p{margin-top:22px;color:var(--muted);max-width:58ch}
-.about p:first-of-type{margin-top:28px}
-.sites{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}
-.sites span{padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:15px;background:#fff}
+.about .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
+h2{font-size:clamp(46px,6.2vw,92px)}
+.about h2{color:var(--coal)}
+.about p{margin-top:26px;max-width:52ch;color:var(--muted);font-size:20px}
+.about p:first-of-type{margin-top:34px;color:var(--text)}
+.dossier{background:var(--coal);color:var(--bone);padding:34px 32px;position:relative;border-left:8px solid var(--orange)}
+.dossier h3{font-size:34px;color:var(--orange);margin-bottom:20px}
+.dossier ul{list-style:none;padding:0}
+.dossier li{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-top:1px dashed rgba(232,228,212,.28);font-size:19px}
+.dossier li span:first-child{color:var(--khaki)}
+.dossier li span:last-child{text-align:right;font-weight:600}
 
 /* services */
-.services{background:var(--steel);color:#fff}
-.services .head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:56px}
-.services .head p{color:var(--on-dark);max-width:52ch;justify-self:end}
-.board{border-top:2px solid var(--amber)}
-.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) auto;gap:32px;align-items:center;padding:30px 12px;border-bottom:1px solid rgba(255,255,255,.12);transition:background .18s}
-.row:hover{background:rgba(255,255,255,.04)}
-.row h3{font-size:clamp(21px,2.1vw,28px);letter-spacing:-.015em}
-.row p{color:var(--on-dark);font-size:16px;max-width:56ch}
-.row a{font-weight:700;color:var(--amber);white-space:nowrap;padding:10px 0;border-bottom:2px solid transparent}
-.row a:hover{border-bottom-color:var(--amber)}
+.services{background:var(--green);color:var(--bone);overflow:hidden}
+.services::before{content:"";position:absolute;inset:0;opacity:.18;background:
+  repeating-radial-gradient(ellipse at 20% 30%,transparent 0 22px,rgba(0,0,0,.6) 22px 23px),
+  repeating-radial-gradient(ellipse at 85% 80%,transparent 0 30px,rgba(0,0,0,.6) 30px 31px)}
+.services .wrap{position:relative}
+.services h2{max-width:11ch}
+.services .sub{margin-top:24px;max-width:44ch;color:var(--on-dark);font-size:21px}
+.panels{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:64px}
+.panel{position:relative;background:var(--coal);padding:34px 30px 30px;min-height:250px;display:flex;flex-direction:column;transition:background .15s}
+.panel::before,.panel::after{content:"";position:absolute;width:26px;height:26px;border:4px solid var(--orange)}
+.panel::before{top:10px;left:10px;border-right:0;border-bottom:0}
+.panel::after{bottom:10px;right:10px;border-left:0;border-top:0}
+.panel:hover{background:#000}
+.panel h3{font-size:38px;margin-top:6px}
+.panel p{margin-top:14px;color:var(--on-dark);font-size:19px;flex:1}
+.panel a{margin-top:22px;font-family:var(--stencil);font-weight:800;font-size:23px;text-transform:uppercase;letter-spacing:.04em;color:var(--orange);align-self:flex-start;border-bottom:3px solid transparent}
+.panel a:hover{border-bottom-color:var(--orange)}
 
 /* approach */
-.approach{background:var(--concrete)}
-.approach h2{max-width:20ch}
-.cols{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px}
-.col{padding:4px 36px 4px 0}
-.col+.col{padding-left:36px;border-left:2px solid var(--line)}
-.col h3{font-size:22px;letter-spacing:-.01em}
-.col p{margin-top:14px;color:var(--muted)}
+.approach{background:var(--bone)}
+.approach h2{max-width:12ch}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:60px;border-top:4px solid var(--coal)}
+.col{padding:30px 34px 6px 0}
+.col+.col{padding-left:34px;border-left:2px dashed #9b9778}
+.col h3{font-size:34px;color:var(--coal)}
+.col p{margin-top:14px;color:var(--muted);font-size:20px}
 
 /* contact */
-.contact{background:var(--ink);color:#fff;position:relative}
-.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
-.contact h2{max-width:14ch}
-.bignum{display:block;margin-top:40px;font-stretch:125%;font-weight:800;font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;color:var(--amber);line-height:1.1}
-.bignum:hover{color:#FFC93D}
-.details{margin-top:36px;display:grid;gap:22px}
-.details dt{font-size:14px;color:var(--on-dark);font-weight:500}
-.details dd{margin:2px 0 0;font-weight:600;font-size:18px;overflow-wrap:anywhere}
-.details a:hover{color:var(--amber)}
-.details .map{display:inline-block;margin-top:6px;font-size:16px;color:var(--amber);border-bottom:2px solid transparent}
-.details .map:hover{border-bottom-color:var(--amber)}
-form{background:var(--paper);color:var(--text);border-radius:16px;padding:36px}
-form h3{font-size:26px}
-form .intro{margin-top:8px;color:var(--muted);font-size:15px}
+.contact{background:var(--coal);color:var(--bone);overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.contact h2{max-width:9ch}
+.bignum{display:block;margin-top:38px;font-family:var(--stencil);font-weight:900;font-size:clamp(46px,6vw,86px);line-height:.9;color:var(--orange);letter-spacing:.01em}
+.bignum:hover{color:#FF8440}
+.details{margin-top:38px;display:grid;gap:22px}
+.details dt{font-size:16px;color:var(--khaki);font-weight:500}
+.details dd{margin:2px 0 0;font-size:23px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.details a:hover{color:var(--orange)}
+.details .map{display:inline-block;margin-top:8px;font-size:19px;color:var(--orange);border-bottom:2px solid transparent}
+.details .map:hover{border-bottom-color:var(--orange)}
+form{background:var(--bone);color:var(--text);padding:38px;position:relative;border-top:10px solid var(--orange)}
+form h3{font-size:44px;color:var(--coal)}
+form .intro{margin-top:10px;color:var(--muted);font-size:18px}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
-.field{display:grid;gap:7px}
+.field{display:grid;gap:6px}
 .field.full{grid-column:1/-1}
-label{font-weight:600;font-size:14px}
-input,select,textarea{font:inherit;font-size:16px;width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--text)}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(244,180,26,.55)}
+label{font-weight:700;font-size:17px}
+input,select,textarea{font:inherit;font-size:18px;width:100%;padding:12px 14px;border:2px solid var(--coal);border-radius:0;background:#F6F3E8;color:var(--text)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-offset:0}
 textarea{min-height:120px;resize:vertical}
 form .btn{width:100%}
-.note{margin-top:14px;font-size:13px;color:var(--muted)}
+.note{margin-top:14px;font-size:16px;color:var(--muted)}
 
-/* footer */
-footer{background:#080F17;color:var(--on-dark);padding:56px 0 28px;font-size:15px}
-.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:36px}
+footer{background:#0A0B07;color:var(--on-dark);padding:56px 0 30px;font-size:18px}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:34px}
 footer .brand{margin-bottom:16px}
-footer p{max-width:38ch}
-footer h4{color:#fff;font-size:15px;font-weight:700;margin-bottom:12px}
-footer .l{display:grid;gap:8px}
-footer a:hover{color:var(--amber)}
-.copy{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:13px;color:#8593A3}
+footer p{max-width:36ch}
+footer h4{font-family:var(--stencil);font-weight:800;font-size:25px;color:var(--orange);text-transform:uppercase;margin-bottom:12px;letter-spacing:.03em}
+footer .l{display:grid;gap:7px}
+footer a:hover{color:var(--orange)}
+.copy{border-top:1px dashed rgba(232,228,212,.25);padding-top:20px;font-size:15px;color:#8b8977}
 
 .mobile-bar{display:none}
 
-@media(max-width:960px){
-  section{padding:80px 0}
-  .hero .wrap{grid-template-columns:1fr;min-height:0;max-height:none;padding-block:56px 64px;gap:48px}
-  .radar{max-width:380px}
+@media(max-width:980px){
+  section{padding:76px 0}
+  .hero .wrap{grid-template-columns:1fr;min-height:0;max-height:none;padding-block:56px 72px;gap:56px}
+  .field-photo{max-width:340px}
   .about .wrap,.contact .wrap{grid-template-columns:1fr;gap:48px}
-  .services .head{grid-template-columns:1fr;gap:18px}
-  .services .head p{justify-self:start}
-  .row{grid-template-columns:1fr auto;gap:10px 20px;padding:26px 4px}
-  .row p{grid-column:1/-1;order:3}
-  .cols{grid-template-columns:1fr;gap:0}
-  .col,.col+.col{padding:28px 0;border-left:0}
-  .col+.col{border-top:2px solid var(--line)}
+  .panels{grid-template-columns:1fr 1fr}
+  .cols{grid-template-columns:1fr}
+  .col,.col+.col{padding:26px 0;border-left:0}
+  .col+.col{border-top:2px dashed #9b9778}
   .fgrid{grid-template-columns:1fr 1fr}
   .fgrid>div:first-child{grid-column:1/-1}
 }
 @media(max-width:760px){
-  body{font-size:16px}
+  body{font-size:18px}
   .toggle{display:grid}
   .nav .btn{display:none}
-  .links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--ink);flex-direction:column;align-items:flex-start;gap:0;padding:8px 16px 20px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--coal);flex-direction:column;gap:0;padding:6px 16px 18px;border-bottom:3px solid var(--orange)}
   .links.open{display:flex}
-  .links a{padding:14px 0;width:100%;font-size:17px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .links a{padding:14px 0;border-bottom:1px dashed rgba(232,228,212,.2);font-size:22px}
   .hero-actions .btn{width:100%}
-  .hero-facts{gap:22px;margin-top:44px}
+  .tapeband div{font-size:21px;gap:8px 28px}
+  .panels{grid-template-columns:1fr}
   .fg{grid-template-columns:1fr}
-  form{padding:26px 20px}
+  form{padding:28px 20px}
   .fgrid{grid-template-columns:1fr}
   footer{padding-bottom:104px}
-  .mobile-bar{position:fixed;z-index:50;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;background:var(--ink);border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
-  .mobile-bar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;font-weight:700;font-size:16px;color:#fff;background:var(--steel2)}
-  .mobile-bar a:first-child{background:var(--amber);color:var(--ink)}
+  .mobile-bar{position:fixed;z-index:60;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;background:var(--coal);border:3px solid var(--orange)}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;min-height:48px;font-family:var(--stencil);font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.04em;color:var(--bone);background:var(--green)}
+  .mobile-bar a:first-child{background:var(--orange);color:var(--coal)}
 }
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .sweep,.pulse{animation:none}
-  .pulse{opacity:.35;transform:scale(.6)}
-  *{transition:none!important}
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
@@ -186,106 +182,91 @@ footer a:hover{color:var(--amber)}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="West Rand Reaction Unit, home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F4B41A"/><circle cx="32" cy="32" r="20" fill="none" stroke="#0D1621" stroke-width="4"/><circle cx="32" cy="32" r="7" fill="#0D1621"/><path d="M32 32 L50 14" stroke="#0D1621" stroke-width="4" stroke-linecap="round"/></svg>
-      <span><b>West Rand Reaction Unit</b><span>Security, Roodepoort</span></span>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 4h22v7H11v15H4zM60 4H38v7h15v15h7zM4 60h22v-7H11V38H4zM60 60H38v-7h15V38h7z" fill="#FF6A1A"/><rect x="25" y="25" width="14" height="14" fill="#E8E4D4"/></svg>
+      <span><b>West Rand<br>Reaction Unit</b></span>
     </a>
     <button class="toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
     </button>
     <nav class="links" id="menu" aria-label="Main">
       <a href="#about">About</a>
       <a href="#services">Services</a>
-      <a href="#approach">Our approach</a>
+      <a href="#approach">Approach</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-amber" href="tel:+27871491538">Call 087 149 1538</a>
+    <a class="btn btn-o" href="tel:+27871491538">Call 087 149 1538</a>
   </div>
 </header>
 
 <main id="top">
   <section class="hero">
+    <svg class="camo" viewBox="0 0 1440 860" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="1440" height="860" fill="#11130E"/>
+      <g fill="#1C2116"><path d="M-40 120C90 40 240 70 330 150c80 70 40 190-70 220S60 400-40 330z"/><path d="M620 -20c120-40 260 10 300 100s-20 170-130 190-230-50-250-130S560 0 620 -20z"/><path d="M1040 380c110-60 280-40 360 50s60 230-60 280-260 20-320-70S960 430 1040 380z"/><path d="M200 620c100-50 230-20 270 60s-30 170-130 190-200-10-220-90 20-130 80-160z"/></g>
+      <g fill="#262E1C"><path d="M60 80C140 30 230 60 270 120s0 120-80 140S30 250 10 180 20 100 60 80z"/><path d="M1160 30c80-30 180 0 200 70s-40 120-120 120-140-30-140-90 20-80 60-100z"/><path d="M520 520c90-40 200 0 220 70s-30 130-110 140-170-30-180-100 30-90 70-110z"/><path d="M880 640c60-30 140-10 160 40s-20 100-80 110-120-20-130-70 10-60 50-80z"/></g>
+      <g fill="#33402A" opacity=".7"><path d="M100 110c40-25 90-10 100 30s-20 60-60 65-80-20-80-55 15-30 40-40z"/><path d="M1200 60c40-15 80 5 85 40s-25 50-60 50-60-15-60-40 10-35 35-50z"/><path d="M570 560c50-20 100 5 105 45s-35 60-75 55-60-20-60-50 10-35 30-50z"/></g>
+    </svg>
     <div class="wrap">
       <div>
-        <h1>Guarding and response for the West Rand.</h1>
-        <p class="lede">One local team for security guarding, access control, alarms, CCTV, electric fencing and gate motors. For homes, estates and businesses in Roodepoort and around.</p>
+        <h1><span>West</span><span>Rand</span><span class="o">Reaction</span><span>Unit</span></h1>
+        <p class="lede">Guarding, response and technical security for homes, estates and businesses in Roodepoort and around.</p>
         <div class="hero-actions">
-          <a class="btn btn-amber" href="tel:+27871491538">Call 087 149 1538</a>
-          <a class="btn btn-ghost" href="https://wa.me/27658314179">WhatsApp us</a>
-        </div>
-        <div class="hero-facts">
-          <div><b>Based in</b>Weltevredenpark, Roodepoort</div>
-          <div><b>Sites</b>Residential, commercial, industrial</div>
+          <a class="btn btn-o" href="tel:+27871491538">Call 087 149 1538</a>
+          <a class="btn btn-l" href="https://wa.me/27658314179">WhatsApp</a>
         </div>
       </div>
-
-      <div class="radar" role="img" aria-label="Radar graphic centred on the West Rand Reaction Unit base in Weltevredenpark, Roodepoort">
-        <svg viewBox="0 0 520 520">
-          <defs>
-            <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F4B41A" stop-opacity=".16"/><stop offset="1" stop-color="#F4B41A" stop-opacity="0"/></radialGradient>
-            <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F4B41A" stop-opacity="0"/><stop offset="1" stop-color="#F4B41A" stop-opacity=".38"/></linearGradient>
-          </defs>
-          <circle cx="260" cy="260" r="250" fill="url(#glow)"/>
-          <circle class="ring" cx="260" cy="260" r="250"/>
-          <circle class="ring" cx="260" cy="260" r="187"/>
-          <circle class="ring" cx="260" cy="260" r="125"/>
-          <circle class="ring" cx="260" cy="260" r="62"/>
-          <line class="grid-l" x1="10" y1="260" x2="510" y2="260"/>
-          <line class="grid-l" x1="260" y1="10" x2="260" y2="510"/>
-          <line class="grid-l" x1="84" y1="84" x2="436" y2="436"/>
-          <line class="grid-l" x1="436" y1="84" x2="84" y2="436"/>
-          <g class="sweep"><path d="M260 260 L510 260 A250 250 0 0 0 481 143 Z" fill="url(#beam)" transform="rotate(-0 260 260)"/><line x1="260" y1="260" x2="510" y2="260" stroke="#F4B41A" stroke-width="2"/></g>
-          <circle class="pulse" cx="260" cy="260" r="250"/>
-          <circle class="pulse p2" cx="260" cy="260" r="250"/>
-          <circle class="blip" cx="260" cy="260" r="9"/>
-          <circle cx="260" cy="260" r="16" fill="none" stroke="#F4B41A" stroke-width="2"/>
-          <text x="284" y="252">Our base</text>
-          <text class="sub" x="284" y="270">Weltevredenpark</text>
-        </svg>
-      </div>
+      <figure class="field-photo">
+        <span class="tape" aria-hidden="true"></span>
+        <div class="ph"><img src="https://img1.wsimg.com/isteam/ip/3d480dcb-9e05-48d5-bcdd-f4b54b250fba/235833264_885426755397485_2385919780678798403_.jpg" alt="West Rand Reaction Unit branded company vehicle"></div>
+        <figcaption>Weltevredenpark, Roodepoort</figcaption>
+      </figure>
     </div>
   </section>
-  <div class="stripe" aria-hidden="true"></div>
+
+  <div class="tapeband" aria-label="Services at a glance"><div><span>Guarding</span><span>Access control</span><span>Alarms</span><span>CCTV</span><span>Electric fencing</span><span>Gate motors</span></div></div>
 
   <section class="about" id="about">
     <div class="wrap">
-      <div class="photo">
-        <img src="https://img1.wsimg.com/isteam/ip/3d480dcb-9e05-48d5-bcdd-f4b54b250fba/235833264_885426755397485_2385919780678798403_.jpg" alt="West Rand Reaction Unit branded company vehicle" loading="lazy">
-      </div>
       <div>
-        <h2>Local security, run from Roodepoort.</h2>
-        <p>West Rand Reaction Unit provides residential and corporate security from its base in Weltevredenpark. The service covers guarding as well as a technical division for the systems that protect a property.</p>
+        <h2>Local team. Local ground.</h2>
+        <p>West Rand Reaction Unit provides residential and corporate security from its base in Weltevredenpark, Roodepoort. The service covers guarding as well as a technical division for the systems that protect a property.</p>
         <p>Every property is different. Talk to the team about your site and they will explain which services suit it.</p>
-        <div class="sites">
-          <span>Residential estates</span><span>Commercial premises</span><span>Industrial facilities</span><span>Special events</span>
-        </div>
       </div>
+      <aside class="dossier" aria-label="Company details">
+        <h3>At a glance</h3>
+        <ul>
+          <li><span>Base</span><span>Weltevredenpark, Roodepoort</span></li>
+          <li><span>Region</span><span>West Rand, Gauteng</span></li>
+          <li><span>Sites</span><span>Residential, commercial, industrial</span></li>
+          <li><span>Also covers</span><span>Special events</span></li>
+          <li><span>Divisions</span><span>Guarding and technical</span></li>
+        </ul>
+      </aside>
     </div>
   </section>
 
   <section class="services" id="services">
     <div class="wrap">
-      <div class="head">
-        <h2>What we can put on your site.</h2>
-        <p>Six services, from people on the ground to the technology that supports them. Contact us to confirm availability for your property.</p>
-      </div>
-      <div class="board">
-        <div class="row"><h3>Security guarding</h3><p>Guards for residential estates, industrial facilities, commercial premises and special events.</p><a href="#contact" data-service="Security guarding">Enquire</a></div>
-        <div class="row"><h3>Access control</h3><p>Systems that manage who enters your property, facility or site.</p><a href="#contact" data-service="Access control">Enquire</a></div>
-        <div class="row"><h3>Alarm systems</h3><p>Alarms that form part of a coordinated security setup for your property.</p><a href="#contact" data-service="Alarm systems">Enquire</a></div>
-        <div class="row"><h3>CCTV systems</h3><p>Cameras that give you visibility across the key areas of your property.</p><a href="#contact" data-service="CCTV systems">Enquire</a></div>
-        <div class="row"><h3>Electric fencing</h3><p>Perimeter security for residential and commercial sites.</p><a href="#contact" data-service="Electric fencing">Enquire</a></div>
-        <div class="row"><h3>Gate motors and maintenance</h3><p>Gate motor services and maintenance contracts for your site systems.</p><a href="#contact" data-service="Gate motors and maintenance">Enquire</a></div>
+      <h2>What we put on your site.</h2>
+      <p class="sub">People on the ground and the systems that back them up. Contact us to confirm availability for your property.</p>
+      <div class="panels">
+        <article class="panel"><h3>Security guarding</h3><p>Guards for residential estates, industrial facilities, commercial premises and special events.</p><a href="#contact" data-service="Security guarding">Enquire</a></article>
+        <article class="panel"><h3>Access control</h3><p>Systems that manage who enters your property, facility or site.</p><a href="#contact" data-service="Access control">Enquire</a></article>
+        <article class="panel"><h3>Alarm systems</h3><p>Alarms that form part of a coordinated security setup for your property.</p><a href="#contact" data-service="Alarm systems">Enquire</a></article>
+        <article class="panel"><h3>CCTV systems</h3><p>Cameras that give you visibility across the key areas of your property.</p><a href="#contact" data-service="CCTV systems">Enquire</a></article>
+        <article class="panel"><h3>Electric fencing</h3><p>Perimeter security for residential and commercial sites.</p><a href="#contact" data-service="Electric fencing">Enquire</a></article>
+        <article class="panel"><h3>Gate motors and maintenance</h3><p>Gate motor services and maintenance contracts for your site systems.</p><a href="#contact" data-service="Gate motors and maintenance">Enquire</a></article>
       </div>
     </div>
   </section>
 
   <section class="approach" id="approach">
     <div class="wrap">
-      <h2>Security that fits the site.</h2>
+      <h2>Built around your site.</h2>
       <div class="cols">
-        <div class="col"><h3>Tailored to your property</h3><p>Describe your site and what worries you. We suggest an approach that suits it.</p></div>
-        <div class="col"><h3>People and technology</h3><p>Guarding and technical systems come from the same company, so they work as one setup.</p></div>
-        <div class="col"><h3>Direct contact</h3><p>Call, WhatsApp or email the team yourself to ask about services, availability and consultations.</p></div>
+        <div class="col"><h3>Tailored</h3><p>Describe your property and what worries you. We suggest an approach that suits it.</p></div>
+        <div class="col"><h3>People and tech</h3><p>Guarding and technical systems come from the same company, so they work as one setup.</p></div>
+        <div class="col"><h3>Direct line</h3><p>Call, WhatsApp or email the team yourself to ask about services, availability and consultations.</p></div>
       </div>
     </div>
   </section>
@@ -293,7 +274,7 @@ footer a:hover{color:var(--amber)}
   <section class="contact" id="contact">
     <div class="wrap">
       <div>
-        <h2>Talk to us about your site.</h2>
+        <h2>Call us.</h2>
         <a class="bignum" href="tel:+27871491538">087 149 1538</a>
         <dl class="details">
           <div><dt>WhatsApp</dt><dd><a href="https://wa.me/27658314179">065 831 4179</a></dd></div>
@@ -315,7 +296,7 @@ footer a:hover{color:var(--amber)}
               <option>Security guarding</option><option>Access control</option><option>Alarm systems</option><option>CCTV systems</option><option>Electric fencing</option><option>Gate motors and maintenance</option><option>General enquiry</option>
             </select></div>
           <div class="field full"><label for="message">How can we help?</label><textarea id="message" name="message"></textarea></div>
-          <div class="field full"><button class="btn btn-amber" type="submit">Open email enquiry</button></div>
+          <div class="field full"><button class="btn btn-o" type="submit">Open email enquiry</button></div>
         </div>
         <p class="note">Nothing is stored or sent by this website. Your email app sends the message.</p>
       </form>
@@ -327,10 +308,10 @@ footer a:hover{color:var(--amber)}
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F4B41A"/><circle cx="32" cy="32" r="20" fill="none" stroke="#0D1621" stroke-width="4"/><circle cx="32" cy="32" r="7" fill="#0D1621"/><path d="M32 32 L50 14" stroke="#0D1621" stroke-width="4" stroke-linecap="round"/></svg><span><b>West Rand Reaction Unit</b></span></div>
+        <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 4h22v7H11v15H4zM60 4H38v7h15v15h7zM4 60h22v-7H11V38H4zM60 60H38v-7h15V38h7z" fill="#FF6A1A"/><rect x="25" y="25" width="14" height="14" fill="#E8E4D4"/></svg><span><b>West Rand<br>Reaction Unit</b></span></div>
         <p>Residential and commercial guarding and technical security in Roodepoort and the West Rand.</p>
       </div>
-      <div><h4>Pages</h4><div class="l"><a href="#about">About</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></div></div>
+      <div><h4>Pages</h4><div class="l"><a href="#about">About</a><a href="#services">Services</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div></div>
       <div><h4>Contact</h4><div class="l"><a href="tel:+27871491538">087 149 1538</a><a href="https://wa.me/27658314179">WhatsApp 065 831 4179</a><a href="mailto:guarding@westrandreaction.co.za">guarding@westrandreaction.co.za</a></div></div>
     </div>
     <div class="copy">© <span id="year">2026</span> West Rand Reaction Unit. All rights reserved.</div>
@@ -346,7 +327,6 @@ function closeMenu(){menu.classList.remove("open");toggle.setAttribute("aria-exp
 toggle.addEventListener("click",()=>{const o=menu.classList.toggle("open");toggle.setAttribute("aria-expanded",String(o));toggle.setAttribute("aria-label",o?"Close menu":"Open menu")});
 menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",closeMenu));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});
-// "Enquire" links preselect the service in the form
 document.querySelectorAll("[data-service]").forEach(a=>a.addEventListener("click",()=>{document.getElementById("service").value=a.dataset.service}));
 document.getElementById("enquiry").addEventListener("submit",e=>{
   e.preventDefault();
